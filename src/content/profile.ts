@@ -27,8 +27,8 @@ export const profile: Profile = {
     },
     {
       label: "LinkedIn",
-      href: "https://www.linkedin.com/in/fahry-fauzi-69a816326/",
-      handle: "in/fahry-fauzi-69a816326",
+      href: "https://www.linkedin.com/in/muhammad-fahry-fauzi",
+      handle: "in/muhammad-fahry-fauzi",
       icon: "linkedin",
     },
     {
