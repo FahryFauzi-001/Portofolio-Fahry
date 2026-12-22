@@ -38,9 +38,44 @@ export default function AboutPage() {
           </div>
 
           <div className="mt-6 space-y-4 text-base leading-relaxed text-[#5E5B55]">
-            {profile.longBio.map((paragraph, idx) => (
-              <p key={idx}>{paragraph}</p>
-            ))}
+            <p>
+              Hi, I&apos;m Fahry, a Computer Science student at BINUS University
+              Bandung focused on web and Android development. What matters most
+              to me is turning everyday problems into apps people can actually
+              use.
+            </p>
+
+            <h2 className="pt-2 font-bold">What I&apos;ve built</h2>
+            <p>
+              On the web, I built BenerGasih on my own, a fact-checking app for
+              claims and news links. In a team of five, I contributed to Bomber
+              Burger Smart Menu, a QR menu with AI dish recommendations.
+            </p>
+            <p>
+              On mobile, I developed Kinclong, a laundry pickup app with order
+              tracking, and MyMoneyManager, a personal finance tracker. Both
+              work offline and are built with Kotlin.
+            </p>
+            <p>
+              I&apos;ve also worked on machine learning and IoT projects,
+              including Superstore Profit Predictor, SignFlow AI for sign
+              language recognition, and a fire and smoke alarm with Telegram
+              alerts.
+            </p>
+
+            <h2 className="pt-2 font-bold">Experience</h2>
+            <p>
+              I&apos;m used to working in teams, keeping everyone&apos;s work
+              aligned, and solving hardware and code problems. As a Technical
+              Support Assistant in a BINUS community program, I helped students
+              during IoT and basic AI practice.
+            </p>
+
+            <h2 className="pt-2 font-bold">What&apos;s next</h2>
+            <p>
+              I&apos;m looking for a Web or App Developer internship where I can
+              contribute and keep learning with a team.
+            </p>
           </div>
 
           <div className="mt-7 flex flex-wrap items-center gap-5">
